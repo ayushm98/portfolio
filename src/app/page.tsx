@@ -616,7 +616,7 @@ export default function Home() {
       title: 'Brckt',
       description: 'Production RAG system for real-time tennis analytics. Built 5-stage pipeline with query routing, hybrid retrieval, and streaming generation. Reduced LLM latency from 3s to 400ms (7.5x faster) using chunked streaming. Integrated via FastAPI endpoints.',
       tags: ['FastAPI', 'Qdrant', 'LLM Streaming'],
-      github: 'https://github.com/ayushm98/brckt-rag',
+      github: null,
       demo: 'https://brckt.io',
       demoLabel: 'Live Site',
       diagram: BrcktDiagram,
@@ -628,7 +628,7 @@ export default function Home() {
       description: 'Multi-agent AI system for autonomous code generation. Four specialized agents (Planner, Coder, Reviewer, Tester) orchestrate complex coding tasks with sandboxed E2B execution—reducing iteration time by 60% vs manual development cycles. LangGraph provides state management for reliable agent coordination, solving the coordination failure problem (30% → <5%).',
       tags: ['Claude 4.5', 'LangGraph', 'E2B'],
       github: 'https://github.com/ayushm98/Devon',
-      demo: 'https://codepilot.ayushkm.com',
+      demo: null,
       diagram: CodePilotDiagram,
       metric: '4',
       metricLabel: 'Agents',
@@ -638,7 +638,7 @@ export default function Home() {
       description: 'Production MLOps platform for real-time fraud detection. Sub-100ms inference (5x faster than industry standard 500ms) with automated retraining on drift. Handles 10K+ predictions/sec with Grafana observability. Why it matters for 2026: Same MLOps patterns power LLM guardrails—fraud detection principles transfer directly to prompt injection detection and output validation for GenAI systems.',
       tags: ['FastAPI', 'XGBoost', 'MLflow'],
       github: 'https://github.com/ayushm98/ml-monitor',
-      demo: 'https://monitor.ayushkm.com/d/a4efd0b5-5597-4ea7-b1c1-e9be8ff21791/fraud-detection-monitoring',
+      demo: null,
       diagram: MLMonitorDiagram,
       metric: '<100',
       metricLabel: 'ms latency',
@@ -648,7 +648,7 @@ export default function Home() {
       description: 'Intelligent LLM router with semantic caching. DistilBERT classifier achieves 97% routing accuracy at 50ms—routes 70% of queries to GPT-3.5, 30% to GPT-4 based on complexity. Result: 60% cost reduction vs 100% GPT-4 baseline. Hybrid cache strategy (exact-match Redis + semantic Qdrant) dropped false positives from 15% → <2% through threshold tuning.',
       tags: ['DistilBERT', 'Qdrant', 'Redis'],
       github: 'https://github.com/ayushm98/cascade',
-      demo: 'https://cascade.ayushkm.com',
+      demo: null,
       diagram: CascadeDiagram,
       metric: '60%',
       metricLabel: 'cost saved',
@@ -668,10 +668,10 @@ export default function Home() {
 
   const experiences = [
     {
-      role: 'GenAI Engineer',
+      role: 'AI Engineer',
       company: 'Radical Squares',
       companyUrl: 'https://radicalsquares.com',
-      period: 'Jan 2026 — Present',
+      period: 'Jan 2026 — Nov 2026',
       description: 'Developing production GenAI applications integrating OpenAI GPT-4o APIs with LangChain. Built full-stack AI platform with React/FastAPI, implemented RAG pipeline with vector embeddings, and deployed microservices with Docker/Redis achieving 94.6% API cost reduction.',
       highlights: ['GPT-4o', 'RAG Pipeline', '94.6% cost reduction'],
     },
@@ -684,7 +684,7 @@ export default function Home() {
       highlights: ['Llama 3.3-70B', 'SSE Streaming', 'Docker/Caddy'],
     },
     {
-      role: 'GenAI Developer',
+      role: 'AI Engineer',
       company: 'Riverside Global',
       companyUrl: 'https://riversideglobal.co',
       period: 'Jun 2025 — Dec 2025',
@@ -818,7 +818,7 @@ export default function Home() {
                   I make AI systems practical, performant, and production-ready.
                 </h1>
                 <p className="mt-5 text-zinc-400 text-lg md:text-xl leading-relaxed max-w-xl">
-                  Currently at{' '}
+                  Previously at{' '}
                   <a
                     href="https://radicalsquares.com"
                     target="_blank"
@@ -835,7 +835,7 @@ export default function Home() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                     </svg>
                   </a>
-                  {' '}building RAG pipelines, LLM orchestration, and real-time inference infrastructure.
+                  {' '}building RAG pipelines, LLM orchestration, and real-time inference infrastructure. Based in Delhi.
                 </p>
                 <div className="mt-12 flex items-center gap-4">
                   <a
@@ -951,6 +951,7 @@ export default function Home() {
                             {project.demoLabel || 'Live Demo'}
                           </a>
                         )}
+                        {project.github && (
                         <a
                           href={project.github}
                           target="_blank"
@@ -962,6 +963,7 @@ export default function Home() {
                           </svg>
                           View Code
                         </a>
+                        )}
                       </div>
                     </div>
                     {/* Separator between projects */}
