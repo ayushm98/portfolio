@@ -542,7 +542,7 @@ export default function Home() {
 
   // Copy email to clipboard
   const copyEmailToClipboard = () => {
-    navigator.clipboard.writeText('ayushkumarmalik10@gmail.com')
+    navigator.clipboard.writeText('ayushm.main@gmail.com')
     setEmailCopied(true)
     setTimeout(() => setEmailCopied(false), 2000)
   }
@@ -1295,7 +1295,7 @@ export default function Home() {
                   className="inline-flex items-center gap-3 px-6 py-3 bg-zinc-100 text-zinc-900 rounded-lg text-[15px] font-medium hover:bg-white transition-colors group relative z-10 cursor-pointer"
                   style={{ pointerEvents: 'auto' }}
                 >
-                  <span>ayushkumarmalik10@gmail.com</span>
+                  <span>ayushm.main@gmail.com</span>
                   <svg
                     className="w-4 h-4 transition-transform group-hover:translate-x-1"
                     fill="none"
